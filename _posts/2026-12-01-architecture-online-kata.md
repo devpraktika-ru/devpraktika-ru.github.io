@@ -5,6 +5,8 @@ price: 0
 networkly_id: 7224
 preview: "https://github.com/user-attachments/assets/4ce94989-9952-47fc-a730-e409b36472ce"
 description: Напоминаем покупателю о товарах, которые он оставил в корзине.
+vkvideo: oid=-241467855&id=456239027&hash=97692e31e0bd63ea&hd=3
+youtube: QGHFNmyhAPI?si=DGOoWiSvWaFadr0U
 educators:
   - mark-shevchenko
 ---
