@@ -5,6 +5,8 @@ price: 0
 networkly_id: 7223
 preview: "https://github.com/user-attachments/assets/d03772ab-cd79-4dc8-9723-e2f22f319b4b"
 description: Разбираемся, как сделать игровой мир похожим на реальный.
+vkvideo: oid=-241467855&id=456239028&hash=c9858a13ba7a54eb&hd=3
+youtube: vZQm1N9ZQMo?si=7KMuTThy-fHkL-bk
 educators:
   - anton-stekanov
 ---
