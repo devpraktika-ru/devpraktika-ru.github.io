@@ -1,6 +1,6 @@
 ---
 date: 2026-12-10T19:30:00+03:00
-title: "Столкновение частиц (Java)"
+title: "Столкновение частиц (Java)"
 price: 0
 networkly_id: 7293
 preview: 

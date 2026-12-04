@@ -1,6 +1,6 @@
 ---
 date: 2026-12-15T19:30:00+03:00
-title: "Тестирование бизнес-логики (C#)"
+title: "Тестирование бизнес-логики (C#)"
 price: 0
 networkly_id: 7287
 preview: "https://github.com/user-attachments/assets/64c7c8d2-5fe5-47e6-923c-44a4fbf454c9"
