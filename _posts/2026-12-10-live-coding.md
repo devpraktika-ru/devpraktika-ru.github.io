@@ -3,7 +3,7 @@ date: 2026-12-10T19:30:00+03:00
 title: "Столкновение частиц (Java)"
 price: 0
 networkly_id: 7293
-preview: 
+preview: "https://github.com/user-attachments/assets/5099793d-4fa3-4f6b-b5eb-1339e95cf8df"
 description: Разбираемся, как симулировать столкновение частиц.
 educators:
   - anton-stekanov
