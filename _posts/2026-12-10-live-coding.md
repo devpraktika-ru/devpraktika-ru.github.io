@@ -26,3 +26,7 @@ educators:
 
 Встречи проходят в **Контур.Толке**.
 Ссылка на звонок доступна после регистрации.
+
+## Ссылки
+
+* [GitHub](https://github.com/anton0xf/particles/tree/live)

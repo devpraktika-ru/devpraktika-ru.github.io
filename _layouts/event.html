@@ -41,7 +41,7 @@ layout: default
         <h2>Следующие встречи</h2>
         <ul>
         {% for event in upcoming_events %}
-          <li><small class="fw-bold">📅 {{ event.date | date: "%d.%m.%Y" }} ⏰ {{ event.date | date: "%H:%M" }}</small> <a href="{{ event.url | relative_url }}">{{ event.title }}</a><br />
+          <li><span class="small">📅 {{ event.date | date: "%d.%m.%Y" }} ⏰ {{ event.date | date: "%H:%M" }}</span> <a href="{{ event.url | relative_url }}">{{ event.title }}</a><br />
           <a class="fw-bold" href="https://networkly.app/event/{{ event.networkly_id }}?utm_source=devpraktika.ru&amp;utm_medium=organic&amp;utm_campaign=event_{{ event.networkly_id }}_announcement">Записаться ➤</a></li>
         {% endfor %}
         </ul>
