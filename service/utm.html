@@ -40,8 +40,7 @@ title: UTM-генератор
       {% for event in upcoming_events %}
       <option value="event_{{ event.networkly_id }}_announcement"
               data-slug="{{event.slug}}"
-              data-networkly-id="{{event.networkly_id}}"
-              data-url="https://networkly.app/event/{{ event.networkly_id }}">
+              data-networkly-id="{{event.networkly_id}}">
         {{ event.date | date: '%d.%m.%Y' }} — {{ event.title | escape }}
       </option>
       {% endfor %}
@@ -59,26 +58,27 @@ function updateLink() {
   if (source == 'devpraktika.ru') medium = 'organic';
   const campaign = document.getElementById('campaign');
 
-  var url;
+  var baseUrl;
   switch (site) {
     case 'networkly':
-      url = 'https://networkly.app/event/' + campaign.selectedOptions[0]?.dataset.url;
+      baseUrl = 'https://networkly.app/event/' + campaign.selectedOptions[0]?.dataset.networklyId;
       break;
     case 'devpraktika-site':
-      url = 'https://devpraktika.ru/';
+      baseUrl = 'https://devpraktika.ru/';
       break;
     case 'devpraktika-event':
-      url = 'https://devpraktika.ru/' + campaign.selectedOptions[0]?.dataset.slug + '/';
+      baseUrl = 'https://devpraktika.ru/' +campaign.selectedOptions[0]?.dataset.slug + '/';
       break;
   }
 
   const linkElement = document.getElementById('link');
 
-  const url = `${url}?utm_source=${encodeURIComponent(source)}&utm_medium=${encodeURIComponent(medium)}&utm_campaign=${encodeURIComponent(campaign.value)}`;
+  const url = `${baseUrl}?utm_source=${encodeURIComponent(source)}&utm_medium=${encodeURIComponent(medium)}&utm_campaign=${encodeURIComponent(campaign.value)}`;
   linkElement.href = url;
   linkElement.textContent = url;
 }
 
+document.getElementById('site').addEventListener('change', updateLink);
 document.getElementById('source').addEventListener('change', updateLink);
 document.getElementById('campaign').addEventListener('change', updateLink);
 
