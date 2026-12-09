@@ -39,7 +39,7 @@ title: UTM-генератор
     <select class="form-select" id="campaign">
       {% for event in upcoming_events %}
       <option value="event_{{ event.networkly_id }}_announcement"
-              data-slug="{{event.slug}}"
+              data-name="{{ event.date | date: '%Y-%m-%d' }}-{{ event.slug }}"
               data-networkly-id="{{event.networkly_id}}">
         {{ event.date | date: '%d.%m.%Y' }} — {{ event.title | escape }}
       </option>
@@ -67,7 +67,7 @@ function updateLink() {
       baseUrl = 'https://devpraktika.ru/';
       break;
     case 'devpraktika-event':
-      baseUrl = 'https://devpraktika.ru/' +campaign.selectedOptions[0]?.dataset.slug + '/';
+      baseUrl = 'https://devpraktika.ru/events/' +campaign.selectedOptions[0]?.dataset.name + '/';
       break;
   }
 
