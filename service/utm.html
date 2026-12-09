@@ -72,8 +72,7 @@ function updateLink() {
   }
 
   const linkElement = document.getElementById('link');
-
-  const url = `${baseUrl}?utm_source=${encodeURIComponent(source)}&utm_medium=${encodeURIComponent(medium)}`;
+  var url = `${baseUrl}?utm_source=${encodeURIComponent(source)}&utm_medium=${encodeURIComponent(medium)}`;
   if (site != 'devpraktika-site') url += '&utm_campaign=${encodeURIComponent(campaign.value)}';
   linkElement.href = url;
   linkElement.textContent = url;
