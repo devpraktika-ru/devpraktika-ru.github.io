@@ -8,4 +8,8 @@ date,event,slug,networkly_id,format,reach_telegram,reach_vk,page_views,registrat
 2026-11-12,"Subarray Sum Equals K, Path Sum 3: решение с TDD на Java",2026-11-12-live-coding,7140,live-coding,416,19,12,0,3,7,2,
 2026-11-17,"Поиск в kD-дереве на Rust + визуализация с помощью WASM",2026-11-17-live-coding,7141,live-coding,404,17,1,2,5,3,10,
 2026-11-26,"Фракталы на L-системах (Java)",2026-11-26-live-coding,7222,live-coding,238,0,0,5,5,7,2,
-2026-12-01,Забытая корзина,2026-12-01-architecture-online-kata,7224,architecture-online-kata,205,4,1,10,9,,,запись опубликована 01.12.2026; окно 7 дней закрывается 08.12.2026
+2026-12-01,Забытая корзина (архитектурная ката),2026-12-01-architecture-online-kata,7224,architecture-online-kata,205,4,1,10,9,11,4,
+2026-12-03,Симуляция частиц (Java),2026-12-03-live-coding,7223,live-coding,255,4,35,5,4,5,1,
+2026-12-10,Столкновение частиц (Java),2026-12-10-live-coding,7293,live-coding,,,,,,,,анонс опубликован 04.12.2026; окно 7 дней закрывается 11.12.2026
+2026-12-15,Тестирование бизнес-логики (C#),2026-12-15-live-coding,7287,live-coding,,,,,,,,анонс опубликован 08.12.2026; окно 7 дней закрывается 15.12.2026
+2026-12-22,Пишем функцию printf (C),2026-12-22-live-coding,7288,live-coding,,,,,,,,

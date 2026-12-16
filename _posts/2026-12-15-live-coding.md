@@ -5,6 +5,8 @@ price: 0
 networkly_id: 7287
 preview: "https://github.com/user-attachments/assets/64c7c8d2-5fe5-47e6-923c-44a4fbf454c9"
 description: Разбираемся, как TDD помогает писать бизнес-логику.
+vkvideo: oid=-241467855&id=456239030&hash=019aa5f7e323bc42&hd=3
+youtube: xwq8ImUSpiM?si=1BlHEPr5XPQT4He9
 educators:
   - mark-shevchenko
 ---
@@ -38,3 +40,7 @@ Test Driven Development часто демонстрируют на пример�
 
 Встречи проходят в **Контур.Толке**.
 Ссылка на звонок доступна после регистрации.
+
+## Ссылки
+
+* [GitHub](https://github.com/devpraktika-ru/bonuses-cs)

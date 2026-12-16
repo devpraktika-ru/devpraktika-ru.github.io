@@ -5,6 +5,8 @@ price: 0
 networkly_id: 7293
 preview: "https://github.com/user-attachments/assets/5099793d-4fa3-4f6b-b5eb-1339e95cf8df"
 description: Разбираемся, как симулировать столкновение частиц.
+vkvideo: oid=-241467855&id=456239029&hash=ec69b48826d0202c&hd=3
+youtube: zMC0oAQFtOc?si=tQzW5qmLF7uxm-0w
 educators:
   - anton-stekanov
 ---

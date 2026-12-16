@@ -10,6 +10,15 @@ title: UTM-генератор
 
 <div class="mb-3">
   <div class="mb-3">
+    <label class="form-label" for="site">site</label>
+    <select class="form-select" id="site">
+      <option value="networkly">networkly</option>
+      <option value="devpraktika-site">devpraktika (сайт)</option>
+      <option value="devpraktika-event">devpraktika (событие)</option>
+    </select>
+  </div>
+
+  <div class="mb-3">
     <label class="form-label" for="source">utm_source</label>
     <select class="form-select" id="source">
       <option value="devpraktika.ru">devpraktika.ru</option>
@@ -20,6 +29,7 @@ title: UTM-генератор
       <option value="tg_3g">tg_3g (Три Дже Дая)</option>
       <option value="vk_progmsk">vk_progmsk</option>
       <option value="vk_devpraktika">vk_devpraktika</option>
+      <option value="yt_devpraktika">yt_devpraktika</option>
       <option value="calendar">calendar (progmsk)</option>
     </select>
   </div>
@@ -29,7 +39,8 @@ title: UTM-генератор
     <select class="form-select" id="campaign">
       {% for event in upcoming_events %}
       <option value="event_{{ event.networkly_id }}_announcement"
-              data-url="https://networkly.app/event/{{ event.networkly_id }}">
+              data-name="{{ event.date | date: '%Y-%m-%d' }}-{{ event.slug }}"
+              data-networkly-id="{{event.networkly_id}}">
         {{ event.date | date: '%d.%m.%Y' }} — {{ event.title | escape }}
       </option>
       {% endfor %}
@@ -41,18 +52,33 @@ title: UTM-генератор
 
 <script>
 function updateLink() {
+  const site = document.getElementById('site').value;
   const source = document.getElementById('source').value;
   var medium = 'social';
   if (source == 'devpraktika.ru') medium = 'organic';
   const campaign = document.getElementById('campaign');
-  const eventUrl = campaign.selectedOptions[0]?.dataset.url ?? '';
-  const linkElement = document.getElementById('link');
 
-  const url = `${eventUrl}?utm_source=${encodeURIComponent(source)}&utm_medium=${encodeURIComponent(medium)}&utm_campaign=${encodeURIComponent(campaign.value)}`;
+  var baseUrl;
+  switch (site) {
+    case 'networkly':
+      baseUrl = 'https://networkly.app/event/' + campaign.selectedOptions[0]?.dataset.networklyId;
+      break;
+    case 'devpraktika-site':
+      baseUrl = 'https://devpraktika.ru/';
+      break;
+    case 'devpraktika-event':
+      baseUrl = 'https://devpraktika.ru/events/' +campaign.selectedOptions[0]?.dataset.name + '/';
+      break;
+  }
+
+  const linkElement = document.getElementById('link');
+  var url = `${baseUrl}?utm_source=${encodeURIComponent(source)}&utm_medium=${encodeURIComponent(medium)}`;
+  if (site != 'devpraktika-site') url += `&utm_campaign=${encodeURIComponent(campaign.value)}`;
   linkElement.href = url;
   linkElement.textContent = url;
 }
 
+document.getElementById('site').addEventListener('change', updateLink);
 document.getElementById('source').addEventListener('change', updateLink);
 document.getElementById('campaign').addEventListener('change', updateLink);
 
