@@ -5,6 +5,8 @@ price: 0
 networkly_id: 7288
 description: "Изучаем низкий уровень: стек, соглашения о вызовах, буферизацию и уязвимости."
 preview: "https://github.com/user-attachments/assets/470728a0-efb6-4ebb-8055-550545c4c024"
+vkvideo: oid=-241467855&id=456239031&hash=c6a2bfca7e3e1917&hd=3
+youtube: gbrydSSNEbM?si=KbDg1q3xXu-ru7hJ
 educators:
   - mark-shevchenko
 ---
